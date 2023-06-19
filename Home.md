@@ -1,0 +1,26 @@
+<link rel="stylesheet" href="proxies.css">
+
+<nav> <a style="text-decoration:none" href="index.html"><h3>HOME</h3></a> 
+  <a>       </a>
+<a style="text-decoration:none" href="games.html"><h3>GAMES</h3></a>
+  <a>       </a>
+<a style="text-decoration:none" href="proxies.html"><h3>PROXIES</h3></a>
+  <a>       </a>
+<a style="text-decoration:none" href="other.html"><h3>OTHER</h3></a> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+</nav>
+
+<body>
+
+<h1>Unblocked Games 94</h1>
+
+
+</body>
+
+<a style="text-decoration:none" href="games.html"><h1>GAMES</h1></a>
+<a style="text-decoration:none" href="proxies.html"><h1>PROXIES</h1></a>
+<a style="text-decoration:none" href="other.html"><h1>OTHER</h1></a> 
+<a style="text-decoration:none" href="ab.html"><h1>AB cloak</h1></a>
